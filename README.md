@@ -62,3 +62,4 @@ Set your payment terms and a default invoice template before you send a single i
 Zoho Books Desktop is a product of Zoho Corporation. This page is an independent write up and is not affiliated with or endorsed by Zoho. Feature availability and behavior can differ between versions and licence tiers.
 
 <!-- m:547b9a77a6 -->
+
